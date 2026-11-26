@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+
+    <!-- Green Circle Badge (Center: 144, 144, Radius: 70) -->
+    <path
+        android:fillColor="#1EB253"
+        android:pathData="M144,74 C182.66,74 214,105.34 214,144 C214,182.66 182.66,214 144,214 C105.34,214 74,182.66 74,144 C74,105.34 105.34,74 144,74 Z" />
+
+    <!-- Left White Leaf (Sprout) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M143,196 C143,185 142,176 138,168 C131,152 118,142 113,124 C113,114 117,105 125,98 C128,107 137,125 141,146 C143,158 143,180 143,196 Z" />
+
+    <!-- Right White Leaf (Sprout) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M145,166 C147,156 153,142 165,128 C172,120 176,115 178,111 C177,120 172,135 165,146 C159,156 152,163 145,166 Z" />
+
+</vector>

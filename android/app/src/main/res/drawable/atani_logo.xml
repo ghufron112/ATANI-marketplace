@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="640dp"
+    android:viewportWidth="360"
+    android:viewportHeight="640">
+
+    <!-- 1. SOLID BACKGROUND -->
+    <path
+        android:fillColor="#FAFCFA"
+        android:pathData="M0,0 L360,0 L360,640 L0,640 Z" />
+
+    <!-- 2. TOP-RIGHT CORNER WATERMARK LEAF -->
+    <path
+        android:fillColor="#E2F4E7"
+        android:pathData="M410,-30 C270,10 250,90 300,130 C380,115 430,50 410,-30 Z" />
+    <path
+        android:strokeColor="#CEECD7"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M410,-30 C330,50 300,130 300,130" />
+
+    <!-- 3. BOTTOM-LEFT CORNER WATERMARK LEAF -->
+    <path
+        android:fillColor="#E0F3E6"
+        android:pathData="M-50,670 C-20,520 40,450 140,480 C170,540 90,630 -50,670 Z" />
+    <path
+        android:strokeColor="#C7E9D1"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M-50,670 C50,520 140,480 140,480" />
+
+    <!-- 4. SOFT RADIAL AURA BEHIND LOGO (Center at X=180, Y=210) -->
+    <path
+        android:fillColor="#E8F7ED"
+        android:pathData="M180,154 C210,154 236,179 236,210 C236,241 210,266 180,266 C150,266 124,241 124,210 C124,179 150,154 180,154 Z" />
+
+    <!-- 5. THREE LEAVES SPROUT LOGO (Center at X=180, Y=210) -->
+    <!-- Left Leaf (Vibrant Emerald Green) -->
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M173,232 C161,228 147,207 147,185 C147,165 160,150 165,147 C167,165 174,190 175,214 C175,223 174,230 173,232 Z" />
+    <!-- Left Leaf Vein -->
+    <path
+        android:strokeColor="#86EFAC"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M173,230 C171,214 167,187 165,154" />
+
+    <!-- Center Sprout Leaf (Fresh Lime/Mint) -->
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M175,187 C170,169 175,150 192,130 C200,144 202,162 190,178 C183,187 176,190 175,187 Z" />
+
+    <!-- Right Leaf (Deep Forest Green) -->
+    <path
+        android:fillColor="#0D6832"
+        android:pathData="M176,226 C178,199 187,171 221,150 C232,173 228,202 214,216 C203,228 185,230 176,226 Z" />
+    <!-- Right Leaf Highlight Face -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M177,224 C178,203 187,176 219,154 C212,173 207,196 189,214 C183,221 180,223 177,224 Z" />
+
+    <!-- 6. TEXT "ATANI" (Refined, Smaller & Perfectly Centered, Y=265 to Y=287) -->
+    <!-- Letter 'A' (X: 132 to 148) -->
+    <path
+        android:strokeColor="#094E28"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M132,287 L140,265 L148,287 M135,280 L145,280" />
+
+    <!-- Letter 'T' (X: 155 to 173) -->
+    <path
+        android:strokeColor="#094E28"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M155,265 L173,265 M164,265 L164,287" />
+
+    <!-- Letter 'A' (X: 180 to 196) -->
+    <path
+        android:strokeColor="#094E28"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M180,287 L188,265 L196,287 M183,280 L193,280" />
+
+    <!-- Letter 'N' (X: 203 to 219) -->
+    <path
+        android:strokeColor="#094E28"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M203,287 L203,265 L219,287 L219,265" />
+
+    <!-- Letter 'I' (X: 226) -->
+    <path
+        android:strokeColor="#094E28"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M226,265 L226,287" />
+
+    <!-- 7. TAGLINE PILL BADGE "PASAR HASIL TANI LOKAL" (Centered at X=180, Y=308) -->
+    <path
+        android:fillColor="#EFF8F2"
+        android:strokeColor="#A7F3D0"
+        android:strokeWidth="1.0"
+        android:pathData="M116,299 L244,299 C249,299 253,303 253,308 C253,313 249,317 244,317 L116,317 C111,317 107,313 107,308 C107,303 111,299 116,299 Z" />
+
+    <!-- Green Dot Indicator -->
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M120,306 C121,306 122,307 122,308 C122,309 121,310 120,310 C119,310 118,309 118,308 C118,307 119,306 120,306 Z" />
+
+    <!-- Tagline Bar Inside Pill -->
+    <path
+        android:strokeColor="#166534"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M129,308 L241,308" />
+
+    <!-- 8. BOTTOM CAPSULE INDICATORS (Centered at X=180, Y=570) -->
+    <!-- Active capsule (Dark Green, width 26) -->
+    <path
+        android:fillColor="#0F5132"
+        android:pathData="M156,569 L176,569 C177.5,569 179,570 179,571 C179,572 177.5,573 176,573 L156,573 C154.5,573 153,572 153,571 C153,570 154.5,569 156,569 Z" />
+
+    <!-- Middle capsule (Mint Green, width 10) -->
+    <path
+        android:fillColor="#BBF7D0"
+        android:pathData="M186,569 L192,569 C193,569 194,570 194,571 C194,572 193,573 192,573 L186,573 C185,573 184,572 184,571 C184,570 185,569 186,569 Z" />
+
+    <!-- Right capsule (Mint Green, width 10) -->
+    <path
+        android:fillColor="#BBF7D0"
+        android:pathData="M201,569 L207,569 C208,569 209,570 209,571 C209,572 208,573 207,573 L201,573 C200,573 199,572 199,571 C199,570 200,569 201,569 Z" />
+
+</vector>
